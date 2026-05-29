@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+}
+
+.app {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  font-size: 42px;
+}
+
+input {
+  width: 90%;
+  padding: 15px;
+  margin: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+}
+
+textarea {
+  width: 90%;
+  height: 100px;
+  padding: 15px;
+  margin: 10px;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  border: none;
+  border-radius: 15px;
+  resize: none;
+}
+
+button {
+  padding: 15px 25px;
+  margin: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background: white;
+  color: #333;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.07);
+  background: #ffeaa7;
+}
+
+.hidden {
+  display: none;
+}
+
+.fingerBox {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 8px;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.out {
+  background: rgba(255, 80, 80, 0.5);
+}
+
+.win {
+  background: rgba(80, 255, 150, 0.5);
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.rankItem {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 12px;
+  padding: 15px;
+  border-radius: 15px;
+}

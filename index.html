@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>손가락 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>✋ 손가락 게임</h1>
+
+    <div id="menu">
+      <input id="playerName" placeholder="이름 입력">
+      <textarea id="sentence" placeholder="문장 입력"></textarea>
+
+      <button onclick="playGame()">게임하기</button>
+      <button onclick="showRanking()">랭킹보기</button>
+    </div>
+
+    <div id="game" class="hidden">
+      <h2>🎯 결과</h2>
+      <div id="process"></div>
+      <div id="result"></div>
+
+      <button onclick="goMenu()">메인으로</button>
+    </div>
+
+    <div id="ranking" class="hidden">
+      <h2>🏆 랭킹</h2>
+      <div id="rankingList"></div>
+
+      <button onclick="clearRanking()">랭킹 초기화</button>
+      <button onclick="goMenu()">메인으로</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
